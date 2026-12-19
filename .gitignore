@@ -15,7 +15,9 @@ out/
 bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
-
+*.class
+.idea/
+*.iml
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
